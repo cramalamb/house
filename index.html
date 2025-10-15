@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Hunt Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <header class="hero">
+        <h1>Home Hunt Dashboard</h1>
+        <p>
+          Enter an address to explore property details, comparable sales, neighborhood context, and nearby lifestyle perks.
+        </p>
+      </header>
+
+      <section class="search-panel">
+        <form id="search-form" autocomplete="off">
+          <label class="field-label" for="address-input">Address</label>
+          <div class="input-group">
+            <input
+              id="address-input"
+              name="address"
+              type="text"
+              list="address-options"
+              placeholder="2541 Waterside Dr NW, Washington, DC 20008"
+              aria-describedby="address-hint"
+              required
+            />
+            <button type="submit">Search</button>
+          </div>
+          <datalist id="address-options"></datalist>
+          <p class="hint" id="address-hint">Start typing to see addresses we know about.</p>
+        </form>
+      </section>
+
+      <section id="status" class="status" hidden></section>
+
+      <section id="result" class="result" aria-live="polite"></section>
+    </main>
+
+    <template id="house-template">
+      <article class="house-card">
+        <header class="house-header">
+          <div class="house-title">
+            <p class="house-price"></p>
+            <h2 class="house-address"></h2>
+            <p class="house-market-summary"></p>
+          </div>
+          <dl class="house-specs">
+            <div>
+              <dt>Bedrooms</dt>
+              <dd class="house-beds"></dd>
+            </div>
+            <div>
+              <dt>Bathrooms</dt>
+              <dd class="house-baths"></dd>
+            </div>
+            <div>
+              <dt>Square Footage</dt>
+              <dd class="house-sqft"></dd>
+            </div>
+            <div>
+              <dt>Lot Size</dt>
+              <dd class="house-lot"></dd>
+            </div>
+            <div>
+              <dt>Year Built</dt>
+              <dd class="house-year"></dd>
+            </div>
+            <div>
+              <dt>Walk Score</dt>
+              <dd class="house-walk"></dd>
+            </div>
+          </dl>
+        </header>
+
+        <section class="house-location" hidden>
+          <h3>Location</h3>
+          <div class="map-wrapper">
+            <iframe
+              class="location-map"
+              title="Property location map"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer"
+            ></iframe>
+          </div>
+          <a class="map-link" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+        </section>
+
+        <section class="house-highlights" hidden>
+          <h3>Highlights</h3>
+          <ul class="highlights-list"></ul>
+        </section>
+
+        <section class="house-market" hidden>
+          <h3>Market Snapshot</h3>
+          <ul class="market-list"></ul>
+          <div class="house-comps" hidden>
+            <h4>Comparable properties</h4>
+            <ul class="comp-list"></ul>
+          </div>
+        </section>
+
+        <section class="house-environment" hidden>
+          <h3>Environmental Factors</h3>
+          <dl>
+            <div>
+              <dt>Noise pollution</dt>
+              <dd class="house-noise"></dd>
+            </div>
+            <div>
+              <dt>Air quality index</dt>
+              <dd class="house-air-index"></dd>
+            </div>
+            <div>
+              <dt>Air quality notes</dt>
+              <dd class="house-air-notes"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="house-amenities" hidden>
+          <h3>Nearby coffee &amp; lunch spots</h3>
+          <ul class="amenities-list"></ul>
+        </section>
+
+        <section class="house-notes" hidden>
+          <h3>Agent notes</h3>
+          <p class="house-notes-text"></p>
+        </section>
+      </article>
+    </template>
+
+    <template id="not-found-template">
+      <article class="house-card not-found">
+        <h2>No property found</h2>
+        <p>We don\'t have data for that address yet. Double-check the spelling or try a nearby property.</p>
+      </article>
+    </template>
+
+    <template id="error-template">
+      <article class="house-card not-found">
+        <h2>Something went wrong</h2>
+        <p class="error-message"></p>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

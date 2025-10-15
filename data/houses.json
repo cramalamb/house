@@ -1,0 +1,153 @@
+[
+  {
+    "address": "123 Maple Street",
+    "price": 485000,
+    "details": {
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "square_feet": 1820,
+      "lot_size": 0.21,
+      "year_built": 1987,
+      "walk_score": 78
+    },
+    "market": {
+      "price_change": "+1.8% last 30 days",
+      "days_on_market": "12 days",
+      "comp_range": "$460k - $505k"
+    },
+    "highlights": [
+      "Updated kitchen with quartz countertops",
+      "South-facing backyard with mature maple trees",
+      "Finished basement ideal for a media room"
+    ],
+    "notes": "Quiet cul-de-sac in the Oak Ridge school district. Recent roof (2021) and HVAC (2020)."
+  },
+  {
+    "address": "42 Elm Avenue",
+    "price": 649500,
+    "details": {
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "square_feet": 2350,
+      "lot_size": 0.31,
+      "year_built": 1995,
+      "walk_score": 62
+    },
+    "market": {
+      "price_change": "-0.5% last 30 days",
+      "days_on_market": "21 days",
+      "comp_range": "$630k - $675k"
+    },
+    "highlights": [
+      "Vaulted ceilings and skylights in the living room",
+      "Primary suite with soaking tub and walk-in closet",
+      "Short walk to Riverside Trail and community pool"
+    ],
+    "notes": "Zoned for Emerson Elementary. Sellers offering credit for flooring allowance."
+  },
+  {
+    "address": "800 Pine Lane",
+    "price": 725000,
+    "details": {
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "square_feet": 3010,
+      "lot_size": 0.45,
+      "year_built": 2004,
+      "walk_score": 54
+    },
+    "market": {
+      "price_change": "+0.9% last 30 days",
+      "days_on_market": "7 days",
+      "comp_range": "$700k - $755k"
+    },
+    "highlights": [
+      "Chef's kitchen with six-burner range and walk-in pantry",
+      "Three-car garage with EV charging outlet",
+      "Outdoor living space with pergola and gas fire pit"
+    ],
+    "notes": "Located in the Pinecrest Estates HOA. Top-rated Evergreen High School feeder pattern."
+  },
+  {
+    "address": "2541 Waterside Dr NW, Washington, DC 20008",
+    "price": 1275000,
+    "details": {
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "square_feet": 2960,
+      "lot_size": 0.18,
+      "year_built": 1938,
+      "walk_score": 82
+    },
+    "market": {
+      "price_change": "+2.4% last 30 days",
+      "days_on_market": "9 days",
+      "comp_range": "$1.20M - $1.35M",
+      "comps": [
+        {
+          "property": "2509 Waterside Dr NW",
+          "range": "$1.18M - $1.28M",
+          "link": "https://www.redfin.com/DC/Washington/2509-Waterside-Dr-NW-20008/home/10031593",
+          "reason": "Same block Colonial that closed last quarter with near-identical square footage and lot size."
+        },
+        {
+          "property": "2603 Klingle Rd NW",
+          "range": "$1.22M - $1.34M",
+          "link": "https://www.zillow.com/homedetails/2603-Klingle-Rd-NW-Washington-DC-20008/446153_zpid/",
+          "reason": "Quarter-mile away Tudor renovated in 2021 with similar bedroom count and premium kitchen finishes."
+        },
+        {
+          "property": "3211 34th St NW",
+          "range": "$1.19M - $1.31M",
+          "link": "https://www.realtor.com/realestateandhomes-detail/3211-34th-St-NW_Washington_DC_20008_M63119-94620",
+          "reason": "Glover Park Colonial backing to parkland with matching bedroom/bath mix and recent mechanical upgrades."
+        }
+      ]
+    },
+    "highlights": [
+      "Classic brick Colonial with original hardwoods and trim",
+      "Renovated chef's kitchen opening to sunroom and patio",
+      "Primary suite with dual closets and spa shower"
+    ],
+    "notes": "Moments from Rock Creek Park trailheads and the Cleveland Park Metro. Includes secure rear parking for two cars.",
+    "environment": {
+      "noise": "Moderate daytime street noise; evening levels average 48 dBA with occasional aircraft flyovers.",
+      "air_quality_index": 42,
+      "air_quality_category": "Good air quality with seasonal pollen spikes in spring."
+    },
+    "location": {
+      "map_embed": "https://maps.google.com/maps?q=2541%20Waterside%20Dr%20NW%2C%20Washington%2C%20DC%2020008&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "map_link": "https://www.google.com/maps/place/2541+Waterside+Dr+NW,+Washington,+DC+20008/"
+    },
+    "nearby": {
+      "coffee": [
+        {
+          "name": "Baked by Yael",
+          "walking_time": "6 min walk",
+          "drive_time_evening": "3 min by car at 7 PM",
+          "link": "https://bakedbyyael.com/"
+        },
+        {
+          "name": "Saxbys Wisconsin Avenue",
+          "walking_time": "8 min walk",
+          "drive_time_evening": "4 min by car at 7 PM",
+          "link": "https://saxbyscoffee.com/pages/washington-dc-wisconsin-ave"
+        },
+        {
+          "name": "Peet's Coffee - Connecticut Ave",
+          "walking_time": "12 min walk",
+          "drive_time_evening": "5 min by car at 7 PM",
+          "link": "https://locations.peets.com/ll/us/dc/washington/2914-connecticut-avenue-nw"
+        }
+      ],
+      "lunch": [
+        {
+          "name": "District Kitchen",
+          "walking_time": "10 min walk",
+          "drive_time_evening": "5 min by car at 7 PM",
+          "link": "https://districtkitchen.com/"
+        }
+      ]
+    }
+  }
+]
