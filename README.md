@@ -69,7 +69,7 @@ Property records live in [`data/houses.json`](data/houses.json). Each entry foll
       {
         "name": "Cafe Name",
         "walking_time": "5 min walk",
-        "drive_time_evening": "3 min by car at 7\u202fPM",
+        "drive_time_evening": "3 min by car at 7 PM",
         "link": "https://example.com"
       }
     ],
@@ -81,3 +81,8 @@ Property records live in [`data/houses.json`](data/houses.json). Each entry foll
 
 Lowercase and trim addresses before indexing so lookups are case-insensitive. Optional sections (like comparables or nearby spots)
 are ignored automatically when omitted.
+
+## Property snapshots
+
+- `3644.json` — US Property Data (principal edition) for 3644 Kanawha St NW, Washington DC.
+
